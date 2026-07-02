@@ -3,11 +3,12 @@ class SupernoteObsidianSync < Formula
 
   desc "Sync Supernote handwritten notes to Obsidian with Mistral OCR"
   homepage "https://github.com/Kulturban/supernote-obsidian-sync"
-  url "https://github.com/Kulturban/supernote-obsidian-sync/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "08357bc5c48d15d9937772f2b877eb2bcdb54a8e50351a92b337df118f938a2e"
+  url "https://github.com/Kulturban/supernote-obsidian-sync/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "58ab126454049ea6cbe9c251d6bb702fdbf054bbe30943b2d407f84d9c38c133"
   license "MIT"
 
-  depends_on "python@3.12"
+  depends_on "python@3.14"
+  depends_on "pymupdf"
 
   resource "certifi" do
     url "https://files.pythonhosted.org/packages/c9/c7/424b75da314c1045981bd9777432fad05a9e0c69daa4ed7e308bbaffe405/certifi-2026.6.17.tar.gz"
@@ -23,6 +24,7 @@ class SupernoteObsidianSync < Formula
     url "https://files.pythonhosted.org/packages/cd/63/9496c57188a2ee585e0f1db071d75089a11e98aa86eb99d9d7618fc1edce/idna-3.18.tar.gz"
     sha256 "ffb385a7e039654cef1ab9ef32c6fafe283c0c0467bba1d9029738ce4a14a848"
   end
+
 
   resource "python-dotenv" do
     url "https://files.pythonhosted.org/packages/82/ed/0301aeeac3e5353ef3d94b6ec08bbcabd04a72018415dcb29e588514bba8/python_dotenv-1.2.2.tar.gz"
