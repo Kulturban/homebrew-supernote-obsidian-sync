@@ -3,8 +3,8 @@ class SupernoteObsidianSync < Formula
 
   desc "Sync Supernote handwritten notes to Obsidian with Mistral OCR"
   homepage "https://github.com/Kulturban/supernote-obsidian-sync"
-  url "https://github.com/Kulturban/supernote-obsidian-sync/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "544fb40cf9e1e2d3ed253c767c354668109fcfaf226fcc081b46a9cbef8292a7"
+  url "https://github.com/Kulturban/supernote-obsidian-sync/archive/refs/tags/v0.11.0.tar.gz"
+  sha256 "08357bc5c48d15d9937772f2b877eb2bcdb54a8e50351a92b337df118f938a2e"
   license "MIT"
 
   depends_on "python@3.12"
