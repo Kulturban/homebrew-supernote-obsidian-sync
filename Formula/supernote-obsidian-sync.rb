@@ -1,10 +1,10 @@
 class SupernoteObsidianSync < Formula
   include Language::Python::Virtualenv
 
-  desc "Sync Supernote handwritten notes to Obsidian with Mistral OCR"
+  desc "Sync Supernote handwritten notes to Obsidian locally or via cloud VLMs"
   homepage "https://github.com/Kulturban/supernote-obsidian-sync"
-  url "https://github.com/Kulturban/supernote-obsidian-sync/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "72f1c85a1134c07f54d5de669a76ac76117958aaa34a1d327db0c8753a6b259b"
+  url "https://github.com/Kulturban/supernote-obsidian-sync/archive/refs/tags/v0.16.0.tar.gz"
+  sha256 "af17a8225ef402e31843909b6b320f0ccd5e0b177a64dbb8a68be797be5a7fb9"
   license "MIT"
 
   depends_on "python@3.14"

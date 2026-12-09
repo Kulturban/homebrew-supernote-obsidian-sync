@@ -1,8 +1,8 @@
 cask "supsidian" do
-  version "0.11.1"
+  version "0.16.0"
 
-  url "https://github.com/Kulturban/supernote-obsidian-sync/releases/download/v#{version}/Supsidian-v#{version}.zip"
-  sha256 "4da7f9e2d1c0c7d6f685bec655193d805ff97e3078b5862e7d4a1c32206f10ba"
+  url "https://github.com/Kulturban/supernote-obsidian-sync/releases/download/v#{version}/Supsidian-#{version}-macOS.zip"
+  sha256 "f8885ef8a985649be1ef9b28a475c3c327b8b0dfc55460f4e4192fc571455307"
 
   name "Supsidian"
   desc "Menu bar app for syncing Supernote notes to Obsidian"
